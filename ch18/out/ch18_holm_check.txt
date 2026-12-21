@@ -1,0 +1,16 @@
+[1] cm_metal_us Gold: 검정 12개(빈칸 0개), 원 p<0.05 2개, 보정 뒤 0개
+    1월     p=0.026 -> Holm 0.312
+    2월     p=0.125 -> Holm 1.000
+    3월     p=0.149 -> Holm 1.000
+    6월     p=0.048 -> Holm 0.528
+    node 의 engine2.holm 과 같은가: True
+    자료 파일의 method 뒷부분: no multiple-testing correction applied
+[2] cm_etf KODEXGoldF: 검정 5개(빈칸 14개), 원 p<0.05 0개, 보정 뒤 0개
+    금요일    p=0.152 -> Holm 0.760
+    node 의 engine2.holm 과 같은가: True
+    자료 파일의 method 뒷부분: no multiple-testing correction applied
+
+[3] 합성: 효과가 없는 독립 연구 27개를 20,000번 흉내 낸다(seed 7)
+    식: 1 - 0.95^27 = 0.750, 기대 통과 수 27 x 0.05 = 1.35
+    흉내: 하나라도 통과 0.747, 평균 통과 수 1.34
+    Holm 보정 뒤 하나라도 통과 0.050

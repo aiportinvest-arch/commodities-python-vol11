@@ -1,0 +1,34 @@
+묶음           해시 앞 16자         책  기준      목표  창    달력
+cm_etf        81b8930132a4a0bb O  KODEXGoldF    0.09 21일   (없음)
+cm_metal      802c8717091e424c O  GOLD          0.07 21일   (없음)
+cm_metal_us   31fda77ba2a41153 O  Gold          0.06 6개월   monthly
+cm_energy     315bba361a55a17e O  KODEXWTI      0.24 21일   (없음)
+cm_energy_us  e78c26a8ac0b3ca5 O  WTI           0.20 21일   trading
+cm_grain      05ad8e65fe9ec66b O  KODEXGrains3F 0.16 21일   (없음)
+cm_grain_us   b74f05992866cf25 O  CORN          0.09 6개월   monthly
+cm_fx         d3b01d80f2c14ba0 O  USDKRW        0.05 21일   (없음)
+cm_fx_us      7fb46e0caa12290f O  BROAD         0.03 21일   (없음)
+
+묶음           설계 시작   H3 계열 수  고정 규칙 수
+cm_etf        2020-01-02         10            7
+cm_metal      2020-01-02         10            7
+cm_metal_us   1990-01-31          7            7
+cm_energy     2020-01-02         10            7
+cm_energy_us  2006-01-03          7            8
+cm_grain      2020-01-02          3            7
+cm_grain_us   1990-01-31          7            7
+cm_fx         2020-01-02         10            7
+cm_fx_us      2006-01-02         10            7
+
+처음 6개 합본 sha256 앞 16자: c2fbc2a1d49d3556 | 책과 같음
+9개 전체를 같은 방식으로 묶은 값 앞 16자: 2fbe9dbf67eecb62
+연구 수: 27 | 화면 사본(prereg.json)이 봉인본과 같은 묶음: 9/9
+cm_etf: 상태=evaluation pending, 표본외 관측=0, 탐색적 표의 목표=['t10', 't15']
+    KODEXGoldF t10 strategy 낙폭 -18.0% 샤프 0.23 (2020-02-05~2023-12-28)
+    KODEXGoldF t10 buy_hold 낙폭 -24.6% 샤프 0.35 (2020-02-05~2023-12-28)
+cm_energy_us: 상태=evaluation pending, 표본외 관측=0, 탐색적 표의 목표=['t10', 't15']
+    WTI t10 strategy 낙폭 -39.4% 샤프 0.12 (2006-02-03~2023-12-29)
+    WTI t10 buy_hold 낙폭 -93.9% 샤프 0.25 (2006-02-03~2023-12-29)
+cm_metal_us: 상태=evaluation pending, 표본외 관측=0, 탐색적 표의 목표=['t10', 't15']
+    Gold t10 strategy 낙폭 -36.5% 샤프 0.50 (1990-08-31~2023-12-31)
+    Gold t10 buy_hold 낙폭 -39.3% 샤프 0.49 (1990-08-31~2023-12-31)

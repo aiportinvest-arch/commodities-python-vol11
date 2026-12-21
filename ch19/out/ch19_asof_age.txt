@@ -1,0 +1,18 @@
+묶음           달력     기준일      계열  책날까지 찍은날까지 판정
+cm_etf       trading  2026-11-12   40       4         39  갱신 확인
+cm_metal     trading  2026-11-11   19       5         40  갱신 확인
+cm_energy    trading  2026-11-11   13       5         40  갱신 확인
+cm_grain     trading  2026-11-12    3       4         39  갱신 확인
+cm_fx        trading  2026-11-12   13       4         39  갱신 확인
+cm_fx_us     weekly   2026-11-06   19      10         45  갱신 확인
+cm_energy_us trading  2026-11-11    7       5         40  갱신 확인
+cm_grain_us  monthly  2026-09-30    7      47         82  갱신 확인
+cm_metal_us  monthly  2026-10-31    7      16         51  정상
+
+빌드 manifest 의 data_asof 는 DATASETS[0] 하나: cm_etf 2026-11-12
+가장 묵은 묶음: cm_grain_us 2026-09-30 (manifest 값보다 43일 앞)
+
+사전 등록 연구 화면(prereg.json)
+  cm_etf: 기준일 2026-11-12 < 등록일 2026-11-15 -> True, 표본외 0, 평가에 필요한 관측 504
+  cm_grain_us: 기준일 2026-09-30 < 등록일 2026-11-15 -> True, 표본외 0, 평가에 필요한 관측 24
+  라이브 24개월이 차는 달력 날짜: 2028-11-15 (그날까지 731일, 거래일 자료는 504거래일이 차야 평가)

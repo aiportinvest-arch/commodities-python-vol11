@@ -1,0 +1,47 @@
+그룹         단위 | calm 상관(수)  | stormy 상관(수) | 차이
+cm_etf        일 |  0.26 (  506) |   0.47 (  441)  | +0.21
+cm_metal      일 |  0.81 (  469) |   0.86 (  576)  | +0.05
+cm_metal_us   월 |  0.38 (   62) |   0.45 (  156)  | +0.07
+cm_energy     일 | -0.01 (  639) |  -0.01 (  409)  | -0.00
+cm_energy_us  일 |  0.39 ( 1653) |   0.47 ( 2048)  | +0.08
+cm_grain      일 |  0.69 (  661) |   0.82 (  406)  | +0.13
+cm_grain_us   월 |  0.12 (  106) |   0.25 (  164)  | +0.13
+cm_fx         일 | -0.06 (  218) |  -0.06 (  611)  | -0.00
+cm_fx_us      일 |  0.42 ( 1511) |   0.49 ( 1633)  | +0.07
+
+칸 하나씩 고르면(calm_down 칸 대 둘 중 높은 stormy 칸)
+cm_metal_us    0.36 →  0.47 (stormy_up)  차이 +0.11
+cm_energy_us   0.40 →  0.50 (stormy_up)  차이 +0.10
+cm_grain_us    0.11 →  0.26 (stormy_down)  차이 +0.15
+cm_fx_us       0.44 →  0.50 (stormy_up)  차이 +0.06
+cm_etf         0.23 →  0.53 (stormy_down)  차이 +0.30
+
+국면 6칸 자세히: 국제 곡물(월)과 국내 금(일)
+[cm_grain_us] 지금 국면 calm_up, 기준일 2026-09-30
+  국면         비중  관측  변동성  상관  이후 최악 낙폭(중앙값)
+  calm_down    15.0%    59  11.2%  0.11  -3.6%
+  calm_up      11.9%    47  12.3%  0.13  -1.9%
+  normal_down  12.9%    51  14.2%  0.18  -3.4%
+  normal_up    18.5%    73  13.4%  0.19  -3.7%
+  stormy_down  23.6%    93  21.8%  0.26  -5.3%
+  stormy_up    18.0%    71  19.9%  0.24  -6.6%
+[cm_metal] 지금 국면 stormy_down, 기준일 2026-11-11
+  국면         비중  관측  변동성  상관  이후 최악 낙폭(중앙값)
+  calm_down     5.8%    79  12.4%  0.82  -0.4%
+  calm_up      28.5%   390   8.9%  0.81  -0.7%
+  normal_down   0.2%     3  21.6%  0.80  +0.3%
+  normal_up    23.4%   321  13.4%  0.82  -1.0%
+  stormy_down   7.4%   101  22.6%  0.94  -6.2%
+  stormy_up    34.7%   475  27.0%  0.84  -1.8%
+
+H3 등록 매개변수와 판정 구간
+  cm_metal: 판정 구간 ['live']
+    vol_window = 63
+    terciles = expanding
+    trend_ma = 200
+    min_weeks_per_class = 10
+  cm_metal_us: 판정 구간 ['live']
+    vol_window = 12
+    terciles = expanding
+    trend_ma = 12
+    min_obs_per_class = 10

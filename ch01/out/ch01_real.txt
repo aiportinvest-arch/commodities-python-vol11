@@ -1,0 +1,31 @@
+[1] 봉인 등록부: 해시 앞 16자, 원래 책과 일치, 줄 끝, H1 목표, 목표/0.6
+  cm_etf        81b8930132a4a0bb 같음 CRLF  목표 0.09  중앙값 약 0.15  (LF 로 바꾸면 9bed6b699275fa46)
+  cm_metal      802c8717091e424c 같음 CRLF  목표 0.07  중앙값 약 0.12  (LF 로 바꾸면 5ca548a1b2c6ab89)
+  cm_metal_us   31fda77ba2a41153 같음 LF  목표 0.06  중앙값 약 0.10  (LF 로 바꾸면 31fda77ba2a41153)
+  cm_energy     315bba361a55a17e 같음 CRLF  목표 0.24  중앙값 약 0.40  (LF 로 바꾸면 8747e846f42c0f18)
+  cm_energy_us  e78c26a8ac0b3ca5 같음 LF  목표 0.20  중앙값 약 0.33  (LF 로 바꾸면 e78c26a8ac0b3ca5)
+  cm_grain      05ad8e65fe9ec66b 같음 CRLF  목표 0.16  중앙값 약 0.27  (LF 로 바꾸면 301b632cdb31e997)
+  cm_grain_us   b74f05992866cf25 같음 LF  목표 0.09  중앙값 약 0.15  (LF 로 바꾸면 b74f05992866cf25)
+  cm_fx         d3b01d80f2c14ba0 같음 CRLF  목표 0.05  중앙값 약 0.08  (LF 로 바꾸면 3f9dd2035634f828)
+  cm_fx_us      7fb46e0caa12290f 같음 CRLF  목표 0.03  중앙값 약 0.05  (LF 로 바꾸면 412d8f504d092e1e)
+  연구 수 27, 하나 이상 우연 통과 0.750
+[2] 공개 prereg.json: 등록부 사본이 봉인 파일과 같은가, 상태
+  cm_etf        같음=True  기준일 2026-11-12  등록 뒤 관측 0  evaluation pending
+  cm_metal      같음=True  기준일 2026-11-11  등록 뒤 관측 0  evaluation pending
+  cm_metal_us   같음=True  기준일 2026-10-31  등록 뒤 관측 0  evaluation pending
+  cm_energy     같음=True  기준일 2026-11-11  등록 뒤 관측 0  evaluation pending
+  cm_energy_us  같음=True  기준일 2026-11-11  등록 뒤 관측 0  evaluation pending
+  cm_grain      같음=True  기준일 2026-11-12  등록 뒤 관측 0  evaluation pending
+  cm_grain_us   같음=True  기준일 2026-09-30  등록 뒤 관측 0  evaluation pending
+  cm_fx         같음=True  기준일 2026-11-12  등록 뒤 관측 0  evaluation pending
+  cm_fx_us      같음=True  기준일 2026-11-06  등록 뒤 관측 0  evaluation pending
+[3] 가격 없음 검사(build.py 와 같은 키 목록)
+  cm_etf        파일 16  금지 키 0  지수열 20개 첫 값 100 아님 0  price_mode=index
+  cm_metal      파일 16  금지 키 0  지수열 20개 첫 값 100 아님 0  price_mode=index
+  cm_metal_us   파일 16  금지 키 0  지수열 14개 첫 값 100 아님 0  price_mode=index
+  cm_energy     파일 16  금지 키 0  지수열 20개 첫 값 100 아님 0  price_mode=index
+  cm_energy_us  파일 16  금지 키 0  지수열 14개 첫 값 100 아님 0  price_mode=index
+  cm_grain      파일 16  금지 키 0  지수열  6개 첫 값 100 아님 0  price_mode=index
+  cm_grain_us   파일 17  금지 키 0  지수열 14개 첫 값 100 아님 0  price_mode=index
+  cm_fx         파일 16  금지 키 0  지수열 20개 첫 값 100 아님 0  price_mode=index
+  cm_fx_us      파일 16  금지 키 0  지수열 20개 첫 값 100 아님 0  price_mode=index

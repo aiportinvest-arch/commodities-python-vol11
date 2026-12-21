@@ -1,0 +1,28 @@
+== cm_fx: 화면 19개, 국제 메뉴 파일 없음
+  국내 모드에서 개요로: -
+  국제 모드에서 개요로: -
+== cm_energy: 화면 19개, 국제 메뉴 파일 없음
+  국내 모드에서 개요로: -
+  국제 모드에서 개요로: -
+== cm_grain: 화면 11개, 국제 메뉴 파일 있음
+  국내 모드에서 개요로: ['food']
+  국제 모드에서 개요로: ['voltarget', 'regimeview']
+  _us.json pages 중 sets.py 가 쓰지 않는 항목: - (pages 10개)
+  note: 월 단위 자료(NASS) 국제 모드: 일 자료 전제 화면(변동성 목표·재연 등)은 빼고 위험·낙폭·꼬리·상관·국면·연구만
+== cm_metal: 화면 19개, 국제 메뉴 파일 있음
+  국내 모드에서 개요로: -
+  국제 모드에서 개요로: ['replay', 'lab', 'volcone', 'timemachine', 'voltarget', 'regimeview', 'corrlab', 'frontier', 'race', 'bubble', 'portfolio']
+  _us.json pages 중 sets.py 가 쓰지 않는 항목: - (pages 13개)
+  note: 월 단위 자료(세계은행 Pink Sheet) 국제 모드
+
+주소별 결과(곡물)
+  grains/risk.html  국내: 그대로
+  grains/risk.html  국제: 그대로
+  grains/voltarget.html  국내: 그대로
+  grains/voltarget.html  국제: overview.html 로 이동
+  grains/volcone.html  국내: 화면 파일 없음
+  grains/volcone.html  국제: 화면 파일 없음
+  grains/food.html  국내: overview.html 로 이동
+  grains/food.html  국제: 그대로
+  grains/regimeview.html  국내: 그대로
+  grains/regimeview.html  국제: overview.html 로 이동

@@ -1,0 +1,29 @@
+생성 스크립트의 cm_fx_us: 12개, 묶음 파일: 19개
+묶음 파일에만 있는 종목: ['BRL', 'INR', 'HKD', 'MYR', 'DKK', 'NZD', 'ZAR']
+생성 스크립트에만 있는 종목: -
+둘 다 있는데 키·invert 가 다른 종목: -
+
+종목  원천 열 접두어        $US 표시  invert  맞음
+BROAD BRD|JRXWTFB_N.B          False   False  예
+AFE   AFE|JRXWTFN_N.B          False   False  예
+EME   EME|JRXWTFO_N.B          False   False  예
+EUR   EUR|RXI$US_N.B.EU         True    True  예
+JPY   JPY|RXI_N.B.JA           False   False  예
+GBP   GBP|RXI$US_N.B.UK         True    True  예
+CAD   CAD|RXI_N.B.CA           False   False  예
+CNY   CNY|RXI_N.B.CH           False   False  예
+KRW   KRW|RXI_N.B.KO           False   False  예
+CHF   CHF|RXI_N.B.SZ           False   False  예
+MXN   MXN|RXI_N.B.MX           False   False  예
+AUD   AUD|RXI$US_N.B.AL         True    True  예
+BRL   BRL|RXI_N.B.BZ           False   False  예
+INR   INR|RXI_N.B.IN           False   False  예
+HKD   HKD|RXI_N.B.HK           False   False  예
+MYR   MYR|RXI_N.B.MA           False   False  예
+DKK   DKK|RXI_N.B.DN           False   False  예
+NZD   NZD|RXI$US_N.B.NZ         True    True  예
+ZAR   ZAL|RXI_N.B.SF           False   False  예
+방향이 어긋난 종목: 0개
+이름과 키 접두어가 다른 종목: ['ZAR']
+
+원천에 있으나 쓰지 않는 열: ['BRDG', 'MJCG', 'OITG', 'NOK', 'SGD', 'LKR', 'SEK', 'TWD', 'THB', 'VEB']

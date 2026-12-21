@@ -1,0 +1,19 @@
+증권 판 화면 수: 26 | 그중 보수·환헤지·세금: ['etfcost', 'fxhedge', 'tax']
+
+dataset        1vc  2vt 3lab  4rb  5dd  5tl  5cr  빈 묶음
+cm_etf           O    O    O    O    O    O    O  -
+cm_metal         O    O    O    -    O    O    O  -
+cm_energy        O    O    O    -    O    O    O  -
+cm_grain         -    O    -    -    O    O    O  -
+cm_fx            O    O    O    -    O    O    O  -
+cm_fx_us         O    O    O    -    O    O    O  -
+cm_energy_us     O    O    O    -    O    O    O  -
+cm_grain_us      -    -    -    -    O    O    O  plan
+cm_metal_us      -    -    -    -    O    O    O  plan
+
+cm_grain: 만들지만 메뉴에 없는 화면 ['food'], 보수·세금 화면 []
+cm_grain_us: 만들지만 메뉴에 없는 화면 ['voltarget'], 보수·세금 화면 []
+cm_metal_us: 만들지만 메뉴에 없는 화면 ['replay', 'lab', 'volcone', 'timemachine', 'voltarget'], 보수·세금 화면 []
+원자재 판 9개 메뉴에 들어간 보수·환헤지·세금 화면 수: 0
+곡물 국제 메뉴의 메모: 월 단위 자료(NASS) 국제 모드: 일 자료 전제 화면(변동성 목표·재연 등)
+                     은 빼고 위험·낙폭·꼬리·상관·국면·연구만

@@ -1,0 +1,27 @@
+josa() = make_cm_i18n.py 94~101행
+
+[1] 개요 화면 헤드라인(home.concl)에 붙은 조사
+  cm_etf        금 선물 ETF는              다시 계산 는
+  cm_metal      금(KRX 금시장)은            다시 계산 은
+  cm_energy     WTI 원유 선물 ETF는         다시 계산 는
+  cm_grain      3대 농산물 선물 ETF는         다시 계산 는
+  cm_fx         원/달러는                  다시 계산 는
+  cm_fx_us      달러 지수(Broad)는          다시 계산 는
+  cm_energy_us  WTI 원유는                다시 계산 는
+  cm_grain_us   옥수수 농가 수취 가격은          다시 계산 은
+  cm_metal_us   금 가격은                  다시 계산 은
+  일치 9/9
+
+[2] 같은 함수를 종목 이름(영문 약칭)에 쓰면
+  이름 88개 중 '은'을 받는 이름 18개:
+    Aluminum, BRL, CORN, Copper, DIESEL, EUR
+    GOLD100, HANAROGlobCarbon, INR, MXN, MYR, NYHDiesel
+    Nickel, Platinum, SOLGlobCarbon, SORGHUM, Silver, ZAR
+  그중 -er 로 끝나 '...버는/...퍼는'으로 읽히는 이름 2개: ['Copper', 'Silver']
+
+[3] 이름이 들어가는 타임머신 문구(tm.short)는 조사를 쓰지 않는다
+  cm_etf: 상장 후 이력이 짧은 종목: {list}. 이 계산은 {n}거래일까지만 
+          가능하며, 상장 전 시작일은 고를 수 없습니다.
+  cm_metal_us: 상장 후 이력이 짧은 종목: {list}. 이 계산은 {n}거래일까지만 
+               가능하며, 상장 전 시작일은 고를 수 없습니다.
+  {list} 바로 뒤가 마침표라 조사가 필요 없다: True

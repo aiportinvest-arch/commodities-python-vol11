@@ -1,0 +1,21 @@
+창별 변동성 순위(높은 순, 연율)
+   21거래일: CORN 33% > COPPER 26% > SILVER 22% > WTI 21% > GOLD 14%
+   63거래일: WTI 69% > CORN 30% > SILVER 22% > COPPER 22% > GOLD 15%
+  252거래일: WTI 48% > CORN 27% > SILVER 23% > COPPER 21% > GOLD 16%
+  NEW 의 252거래일 변동성: None
+
+63거래일 상관 행렬(앞 세 줄, 최소 관측 50)
+        GOLD  SILVER  COPPER   WTI  CORN  NEW
+GOLD    1.00    0.63    0.30  0.12  0.18  NaN
+SILVER  0.63    1.00    0.47  0.15  0.00  NaN
+COPPER  0.30    0.47    1.00 -0.21 -0.04  NaN
+
+252거래일 상관 행렬(앞 세 줄, 최소 관측 201)
+        GOLD  SILVER  COPPER   WTI  CORN  NEW
+GOLD    1.00    0.60    0.31  0.01  0.05  NaN
+SILVER  0.60    1.00    0.42  0.04  0.03  NaN
+COPPER  0.31    0.42    1.00 -0.13 -0.07  NaN
+GOLD-SILVER: 63일 0.63, 252일 0.60
+GOLD-COPPER: 63일 0.30, 252일 0.31
+
+WTI 수중 곡선 점 수 120, 가장 깊은 주 -51.5%
